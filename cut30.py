@@ -1,6 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+
 # Parameters
 L0 = 100          # initial lumens
 k = 0.000077      # rate constant in s^-1 for 3-hour glow
@@ -11,6 +12,7 @@ t = np.linspace(0, 3*3600, 1000)
 
 # Brightness decay
 L = L0 * np.exp(-k * t)
+
 
 # Find threshold crossing (if occurs within 3 hours)
 below_threshold = np.where(L <= threshold)[0]
